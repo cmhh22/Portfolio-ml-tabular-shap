@@ -1,0 +1,22 @@
+{
+  "model_type": "LightGBM",
+  "best_params": {
+    "n_estimators": 737,
+    "max_depth": 4,
+    "learning_rate": 0.020323954422206896,
+    "subsample": 0.6546072427171221,
+    "colsample_bytree": 0.6321884719231452,
+    "reg_alpha": 1.398162170626689e-08,
+    "reg_lambda": 0.520500218399166,
+    "random_state": 42,
+    "verbose": -1
+  },
+  "metrics": {
+    "rmse_log": 0.12137471279694215,
+    "rmse": 18912.13388111833,
+    "mae": 13851.557591203153,
+    "r2": 0.9126103487754438
+  },
+  "n_training_samples": 1166,
+  "n_features": 230
+}
